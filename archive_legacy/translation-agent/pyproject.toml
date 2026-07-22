@@ -44,13 +44,13 @@ pytest-mock = "^3.14.0"
 optional = true
 
 [tool.poetry.group.eval.dependencies]
-nltk = "^3.8.1"
+nltk = "^3.10.0"
 sacrebleu = "^2.4.2"
 google-cloud-translate = "^3.15.3"
 deepl = "^1.18.0"
 numpy = "^1.26.4"
 scipy = "^1.13.0"
-gradio = "^4.31.5"
+gradio = "^6.20.0"
 requests = "^2.32.3"
 beautifulsoup4 = "^4.12.3"
 sentencepiece = "^0.2.0"
